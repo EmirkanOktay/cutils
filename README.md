@@ -29,7 +29,4 @@ Examples:
 ./cutils grep -n "pattern" file.txt
 ```
 
-
-## License
-
 MIT
