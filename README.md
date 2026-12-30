@@ -28,5 +28,3 @@ Examples:
 ./cutils head -n 5 file.txt
 ./cutils grep -n "pattern" file.txt
 ```
-
-MIT
