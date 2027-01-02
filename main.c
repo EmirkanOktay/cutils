@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <string.h>
-#include "include//echo.h"
+#include "include/echo.h"
+#include "include/help.h"
 #include "include/version.h"
 
 int main( int argc, char* argv[]) {
@@ -18,6 +19,12 @@ int main( int argc, char* argv[]) {
         printf("cutils %s\n", CUTILS_VERSION);
         return 0;
     }
+
+    if (strcmp(argv[1], "--help") == 0) {
+        help();
+        return 0;
+    }
+
 
     fprintf(stderr, "unknown command: %s\n", argv[1]);
     return 1;
