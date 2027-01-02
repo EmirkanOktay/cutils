@@ -6,4 +6,5 @@ set(CMAKE_C_STANDARD 11)
 
 add_executable(cutils main.c
         src/echo.c
-        include/echo.h)
+        include/echo.h
+        include/version.h)

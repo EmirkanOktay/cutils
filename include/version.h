@@ -1,0 +1,6 @@
+#ifndef CUTILS_VERSION_H
+#define CUTILS_VERSION_H
+
+#define CUTILS_VERSION "v0.1.0"
+
+#endif //CUTILS_VERSION_H
