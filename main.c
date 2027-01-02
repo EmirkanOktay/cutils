@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <string.h>
-#include "src/echo.h"
+#include "src/include/echo.h"
 
 int main( int argc, char* argv[]) {
 

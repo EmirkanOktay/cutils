@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "echo.h"
+#include "include/echo.h"
 
 int echo1(int argc, char *argv[])
 {
